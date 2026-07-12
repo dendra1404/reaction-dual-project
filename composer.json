@@ -1,0 +1,15 @@
+{
+  "name": "cloud-computing/reaction-duel",
+  "description": "Game online real-time berbasis WebSocket: Reaction Duel",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "cboden/ratchet": "^0.4.4",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "ReactionDuel\\": "src/"
+    }
+  }
+}
